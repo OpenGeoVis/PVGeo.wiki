@@ -1,0 +1,1 @@
+Explain how the ParaView environment and VTK's python wrapping
