@@ -5,6 +5,7 @@
     * [[Install These Plugins|Install-Plugins]]
 
 * [[Plugins|About-Plugins]]
+
     * Filters
         * [[Table to ImageData|Table-to-ImageData]]
         * [[Reshape Table|Reshape-Table]]
@@ -16,5 +17,5 @@
         * [[Read GeoEAS File to Table|Read-GeoEAS-File-to-Table]]
         * [[Read Packed Binary File to Table|Read-Binary-File-to-Table]]
         * [[Read Delimited File to Table|Read-Delimited-File-to-Table]]
-    
+
     * Sources
