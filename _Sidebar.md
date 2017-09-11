@@ -1,10 +1,10 @@
 * [[Home|Home.md]]
 
 * Getting Started
-    * [[ParaView and VTK|Getting-Started/ParaView-and-VTK.md]]
-    * [[Install These Plugins|Getting-Started/Install-Plugins.md]]
+    * [[ParaView and VTK|Getting-Started/ParaView-and-VTK]]
+    * [[Install These Plugins|Getting-Started/Install-Plugins]]
 
-* [[Plugins|Plugins/About-Plugins.md]]
+* [[Plugins|Plugins/About-Plugins]]
     * Filters
         * [[Table to ImageData|Plugins/Filters/Table-to-ImageData.md]]
         * [[Reshape Table|Plugins/Filters/Reshape-Table.md]]
