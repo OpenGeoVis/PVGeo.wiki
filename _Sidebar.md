@@ -3,7 +3,7 @@
 **Getting Started**
 * [[ParaView and VTK|ParaView-and-VTK]]
 * [[Install These Plugins|Install-Plugins]]
-* [[About Plugins|Plugins]]
+* [[About ParaView Plugins|Plugins]]
 
 **Readers**
 * [[Read GeoEAS File to Table|Read-GeoEAS-File-to-Table]]
