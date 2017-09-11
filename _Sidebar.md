@@ -1,19 +1,20 @@
 * [[Home|Home.md]]
 
 * Getting Started
-    * [[ParaView and VTK|Getting-Started/ParaView-and-VTK]]
-    * [[Install These Plugins|Getting-Started/Install-Plugins]]
+    * [[ParaView and VTK|ParaView-and-VTK]]
+    * [[Install These Plugins|Install-Plugins]]
 
-* [[Plugins|Plugins/About-Plugins]]
+* [[Plugins|About-Plugins]]
     * Filters
-        * [[Table to ImageData|Plugins/Filters/Table-to-ImageData.md]]
-        * [[Reshape Table|Plugins/Filters/Reshape-Table.md]]
-        * [[Points to PolyLine|Plugins/Filters/Points-to-PolyLine.md]]
-        * [[Points to Tube|Plugins/Filters/Points-to-Tube.md]]
-        * [[Reshape Table|Plugins/Filters/Reshape-Table.md]]
+        * [[Table to ImageData|Table-to-ImageData]]
+        * [[Reshape Table|Reshape-Table]]
+        * [[Points to PolyLine|Points-to-PolyLine.md]]
+        * [[Points to Tube|Points-to-Tube]]
+        * [[Reshape Table|Reshape-Table]]
 
     * Readers
-        * [[Read GeoEAS File to Table|Plugins/Readers/Read-GeoEAS-File-to-Table.md]]
-        * [[Read Packed Binary File to Table|Plugins/Readers/Read-Binary-File-to-Table.md]]
-        * [[Read Delimited File to Table|Plugins/Readers/Read-Delimited-File-to-Table.md]]
+        * [[Read GeoEAS File to Table|Read-GeoEAS-File-to-Table]]
+        * [[Read Packed Binary File to Table|Read-Binary-File-to-Table]]
+        * [[Read Delimited File to Table|Read-Delimited-File-to-Table]]
+    
     * Sources
