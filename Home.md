@@ -1,17 +1,15 @@
 # Welcome to the ParaView_GP_Plugins wiki!
 
-# Home
+## Getting Started
 
-# Getting Started
+## Plugins
 
-# Plugins
+## Macros
 
-# Macros
+## Exporting Visualization
 
-# Exporting Visualization
+## Build Your Own Plugins
 
-# Build Your Own Plugins
+## Advice For Making Your Own Macros
 
-# Advice For Making Your Own Macros
-
-# Visual Examples
+## Visual Examples
