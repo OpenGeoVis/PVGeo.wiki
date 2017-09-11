@@ -1,4 +1,4 @@
-* [[Home|Home]]
+* [[About this Project|Home]]
 
 * Getting Started
     * [[ParaView and VTK|ParaView-and-VTK]]
