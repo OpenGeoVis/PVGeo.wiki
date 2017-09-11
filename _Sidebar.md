@@ -1,4 +1,4 @@
-* [[Home|Home.md]]
+* [[Home|Home]]
 
 * Getting Started
     * [[ParaView and VTK|ParaView-and-VTK]]
@@ -8,7 +8,7 @@
     * Filters
         * [[Table to ImageData|Table-to-ImageData]]
         * [[Reshape Table|Reshape-Table]]
-        * [[Points to PolyLine|Points-to-PolyLine.md]]
+        * [[Points to PolyLine|Points-to-PolyLine]]
         * [[Points to Tube|Points-to-Tube]]
         * [[Reshape Table|Reshape-Table]]
 
