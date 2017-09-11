@@ -3,7 +3,7 @@
 * Getting Started
     * [[ParaView and VTK|ParaView-and-VTK]]
     * [[Install These Plugins|Install-Plugins]]
-    * [[Plugins|About-Plugins]]
+    * [[Plugins|Plugins]]
 
 * Filters
     * [[Table to ImageData|Table-to-ImageData]]
