@@ -1,6 +1,7 @@
 **[[About this Project|Home]]**
 
 **Getting Started**
+* [[How to Use This Wiki|How-to-Use-This-Wiki]]
 * [[ParaView and VTK|ParaView-and-VTK]]
 * [[Install These Plugins|Install-Plugins]]
 * [[About ParaView Plugins|Plugins]]
@@ -17,7 +18,7 @@
 * [[Points to Tube|Points-to-Tube]]
 * [[Reshape Table|Reshape-Table]]
 
-**[[Build Your Own Plugins*|Build-Your-Own-Plugins]]*
+**[[Build Your Own Plugins*|Build-Your-Own-Plugins]]**
 
 **Macros**
 
