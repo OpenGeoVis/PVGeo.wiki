@@ -17,10 +17,10 @@
 * [[Points to Tube|Points-to-Tube]]
 * [[Reshape Table|Reshape-Table]]
 
-**Build Your Own Plugins**
+**[[Build Your Own Plugins*|Build-Your-Own-Plugins]]*
 
 **Macros**
 
-**Advice For Making Macros**
+**[[Advice For Making Macros|Advice-For-Making-Macros]]**
 
-**Exporting Visualizations**
+**[[Exporting Visualizations|Exporting-Visualizations]]**
