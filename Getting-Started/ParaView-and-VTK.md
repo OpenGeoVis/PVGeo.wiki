@@ -1,1 +1,3 @@
-Explain how the ParaView environment and VTK's python wrapping
+# TODO: Explain the ParaView environment and VTK
+
+# Using ParaVIew
