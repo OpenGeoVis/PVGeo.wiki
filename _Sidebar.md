@@ -23,10 +23,9 @@
 **[[Build Your Own Plugins|Build-Your-Own-Plugins]]**
 
 **Macros**
+* [[Advice For Making Macros|Advice-For-Making-Macros]]
 * [[Scene Export Macros|Scene-Export-Macros]]
 
-**[[Advice For Making Macros|Advice-For-Making-Macros]]**
-
-**[[Exporting Visualizations|Exporting-Visualizations]]**
-
-**[[Entering Virtual Reality|Entering-Virtual-Reality]]**
+** Virtual Reality
+* [[Exporting Visualizations|Exporting-Visualizations]]
+* [[Entering Virtual Reality|Entering-Virtual-Reality]]
