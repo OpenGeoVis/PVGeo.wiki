@@ -13,10 +13,12 @@
 
 **Filters**
 * [[Table to Uniform Grid|Table-to-Uniform-Grid]]
+* [[Flip Grid Axii|Flip-Grid-Axii]]
 * [[Reshape Table|Reshape-Table]]
-* [[Points to PolyLine|Points-to-PolyLine]]
+* [[Add Cell Data to Points|Add-Cell-Data-to-Points]]
 * [[Points to Tube|Points-to-Tube]]
-* [[Reshape Table|Reshape-Table]]
+* [[Translate Origin of Grid|Translate-Origin-of-Grid]]
+* [[Normalize Array|Normalize-Array]]
 
 **[[Build Your Own Plugins|Build-Your-Own-Plugins]]**
 
