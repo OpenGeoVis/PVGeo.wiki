@@ -2,7 +2,7 @@
 
 This repository is all about using ParaView in the geosciences for data and model visualization. Through visualization, we can bring value and hold the product of geoscience in new light to interested parties.
 
-![Alt text](/vel2_iso.png?raw=true)
+![Velocity Model](/vel2_iso.png)
 
 The primary goal of this project is to build plugins for the open-source, multi-platform, data analysis, and visualization application [ParaView](https://www.paraview.org) by Kitware. These plugins are tailored to the visualization of spatially referenced data in the geosciences. The overarching purpose is to develop a heavily documented library of plugins, macros, and examples of how to view standard formats of geoscientific, especially geophysical, data on the ParaView software platform.
 
