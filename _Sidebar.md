@@ -12,7 +12,7 @@
 * [[Read Delimited File to Table|Read-Delimited-File-to-Table]]
 
 **Filters**
-* [[Table to ImageData|Table-to-ImageData]]
+* [[Table to Uniform Grid|Table-to-Uniform-Grid]]
 * [[Reshape Table|Reshape-Table]]
 * [[Points to PolyLine|Points-to-PolyLine]]
 * [[Points to Tube|Points-to-Tube]]
