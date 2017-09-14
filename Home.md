@@ -1,5 +1,7 @@
 # Welcome to the ParaView for Geophysics wiki!
 
+## **NOTICE: THIS WIKI PAGE IS UNDER DEVELOPMENT AND MAY LACK CONTENT**
+
 This repository is all about using ParaView in the geosciences for data and model visualization. Through visualization, we can bring value and hold the products of geoscience in new light to interested parties.
 
 ![Velocity Model](vel2_iso.png)
