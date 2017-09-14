@@ -23,6 +23,7 @@
 **[[Build Your Own Plugins|Build-Your-Own-Plugins]]**
 
 **Macros**
+* [[Scene Export Macros|Scene-Export-Macros]]
 
 **[[Advice For Making Macros|Advice-For-Making-Macros]]**
 
