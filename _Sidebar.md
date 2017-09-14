@@ -3,13 +3,13 @@
 **Getting Started**
 * [[How to Use This Wiki|How-to-Use-This-Wiki]]
 * [[ParaView and VTK|ParaView-and-VTK]]
-* [[Install These Plugins|Install-Plugins]]
 * [[About ParaView Plugins|Plugins]]
+* [[Install These Plugins|Install-Plugins]]
 
 **Readers**
-* [[Read GeoEAS File to Table|Read-GeoEAS-File-to-Table]]
-* [[Read Packed Binary File to Table|Read-Binary-File-to-Table]]
-* [[Read Delimited File to Table|Read-Delimited-File-to-Table]]
+* [[Read GeoEAS File|Read-GeoEAS-File-to-Table]]
+* [[Read Packed Binaries|Read-Binary-File-to-Table]]
+* [[Read Delimited File|Read-Delimited-File-to-Table]]
 
 **Filters**
 * [[Table to Uniform Grid|Table-to-Uniform-Grid]]
