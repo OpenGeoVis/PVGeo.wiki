@@ -26,6 +26,6 @@
 * [[Advice For Making Macros|Advice-For-Making-Macros]]
 * [[Scene Export Macros|Scene-Export-Macros]]
 
-** Virtual Reality
+**Virtual Reality**
 * [[Exporting Visualizations|Exporting-Visualizations]]
 * [[Entering Virtual Reality|Entering-Virtual-Reality]]
