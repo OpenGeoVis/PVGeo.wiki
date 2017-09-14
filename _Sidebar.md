@@ -1,4 +1,4 @@
-**[[About this Project|Home]]**
+**[[About this Project|About-this-Project]]**
 
 **Getting Started**
 * [[How to Use This Wiki|How-to-Use-This-Wiki]]
