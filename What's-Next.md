@@ -1,5 +1,9 @@
 # Features on their way (immediate time frame):
 
+Here is a list of features that are shortly coming to this repo. This list will be regularly updated
+
+Documentation is soon to come. We want to do it right, with tutorials, examples, and detailed justification for need and use. 
+
 ## Readers:
 * *UBC Mesh*
 * *ESRI Grid*
