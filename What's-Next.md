@@ -2,7 +2,7 @@
 
 Here is a list of features that are shortly coming to this repo. This list will be regularly updated
 
-Documentation is soon to come. We want to do it right, with tutorials, examples, and detailed justification for need and use of each reader and filter.
+Documentation is soon to come. We want to do it right: with tutorials, examples, and detailed justification for need and use of each reader and filter.
 
 ## Readers:
 * *UBC Mesh*
