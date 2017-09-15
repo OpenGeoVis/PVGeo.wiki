@@ -1,0 +1,22 @@
+# Features on their way (immediate time frame):
+
+## Readers:
+* *UBC Mesh*
+* *ESRI Grid*
+* Suggestions? Post on the [Issues page](https://github.com/banesullivan/ParaViewGeophysics/issues) as a feature request.
+
+## Filters:
+* *Extract Array:* This will allow you to extract any array from any data structure as vtkPolyData.
+* *Transpose Grid:* Transpose or swap axii of grid data sets (vtkImageData and vtkRectilinearGrid)
+* *Reshape Table:* Adding ability to reshape using fortran ordering on the currently available filter.
+* *Structure Point Set:* This will take scattered point data and create connectivity/structure either in the form of hexahedrons or quads. More info to come.
+* *Make Cubes from Point Set:* This will take a point set and generate cube of some specified size at every point
+* *Projectional Slice:* Exports a slice of a data set projected on vtkPolyLine (capabilities are currently present in ParaView but we may modify)
+
+## Macros:
+* Save screenshots in isometric views, side, top, etc. views
+* Export slices of data set along poly line at every point
+
+
+# Features eventually coming (long run):
+Plan in the works, will update this list soon. Let us know if you have ideas on the [Issues page](https://github.com/banesullivan/ParaViewGeophysics/issues).
