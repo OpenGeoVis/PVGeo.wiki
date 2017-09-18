@@ -5,8 +5,9 @@ Here is a list of features that are shortly coming to this repo. This list will 
 Documentation is soon to come. We want to do it right: with tutorials, examples, and detailed justification for need and use of each reader and filter.
 
 ## Readers:
-* *UBC Mesh*
-* *ESRI Grid*
+* UBC Mesh
+* ESRI Grid
+* ESRI shape files
 * Suggestions? Post on the [Issues page](https://github.com/banesullivan/ParaViewGeophysics/issues) as a feature request.
 
 ## Filters:
@@ -19,8 +20,9 @@ Documentation is soon to come. We want to do it right: with tutorials, examples,
 
 ## Macros:
 * Save screenshots in isometric views, side, top, etc. views
-* Export slices of data set along poly line at every point
+* Export slices of data set along poly line at every point on that line (normal is the vector from that point to the next)
+* Coming to all macros: ability to use a file selection prompt instead of hardcoding file names into the scripts.
 
 
 # Features eventually coming (long run):
-Plan in the works, will update this list soon. Let us know if you have ideas on the [Issues page](https://github.com/banesullivan/ParaViewGeophysics/issues).
+Plan in the works, we will update this list soon. Let us know if you have ideas on the [Issues page](https://github.com/banesullivan/ParaViewGeophysics/issues).
