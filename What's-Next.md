@@ -8,6 +8,7 @@ Documentation is soon to come. We want to do it right: with tutorials, examples,
 * UBC Mesh
 * ESRI Grid
 * ESRI shape files
+* SEG-Y: using the [SegyPy](http://segymat.sourceforge.net/segypy/) Library.
 * Suggestions? Post on the [Issues page](https://github.com/banesullivan/ParaViewGeophysics/issues) as a feature request.
 
 ## Filters:
