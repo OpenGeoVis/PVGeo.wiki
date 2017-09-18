@@ -23,6 +23,11 @@ Documentation is soon to come. We want to do it right: with tutorials, examples,
 * Export slices of data set along poly line at every point on that line (normal is the vector from that point to the next)
 * Coming to all macros: ability to use a file selection prompt instead of hardcoding file names into the scripts.
 
+## Tutorials:
+* Tutorials for each filter / reader will be in their documentation.
+* How to export scene to a shareable 3D format
+* Importing topography (with satellite imagery)
+
 
 # Features eventually coming (long run):
 Plan in the works, we will update this list soon. Let us know if you have ideas on the [Issues page](https://github.com/banesullivan/ParaViewGeophysics/issues).
