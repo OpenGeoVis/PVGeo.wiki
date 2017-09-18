@@ -17,7 +17,7 @@
 * [[Table to Uniform Grid|Table-to-Uniform-Grid]]
 * [[Flip Grid Axii|Flip-Grid-Axii]]
 * [[Reshape Table|Reshape-Table]]
-* [[Add Cell Data to Points|Add-Cell-Data-to-Points]]
+* [[Add Cell Connectivity to Points|Add-Cell-Connectivity-to-Points]]
 * [[Points to Tube|Points-to-Tube]]
 * [[Translate Origin of Grid|Translate-Origin-of-Grid]]
 * [[Normalize Array|Normalize-Array]]
