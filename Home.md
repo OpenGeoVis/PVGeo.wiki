@@ -4,6 +4,8 @@
 
 This repository is all about using ParaView in the geosciences for data and model visualization. Through visualization, we can bring value to data and hold the products of geoscience in a new light to interested parties.
 
+This repository was produced from the work of an undergraduate research project at the Colorado School of Mines titled: Illuminating the Value of Geophysical Imaging through Visualization and Virtual Reality.
+
 ![Velocity Model](vel2_iso.png)
 
 ## Purpose
@@ -28,4 +30,3 @@ Through the deployment of this software, geophysicists will gain an ability to r
      * Document how to use ParaView’s native filters to complete common tasks in the visualization of geoscientific data. For example, applying satellite imagery to a surface that represents topography.
 
 * Develop customizable macros for the visualization of common data formats. This will include developing macros on an individual basis to help others quickly visualize their data and models for quality assessment and individual research needs.
-
