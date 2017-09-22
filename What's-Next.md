@@ -4,6 +4,9 @@ Here is a list of features that are shortly coming to this repo. This list will 
 
 Documentation is soon to come. We want to do it right: with tutorials, examples, and detailed justification for need and use of each reader and filter.
 
+## General Features:
+* Well logs! Readers for common formats and easy ways to project well logs in XYZ space
+
 ## Readers:
 * **UBC Mesh:** both 2D and 3D. Details [here](https://www.eoas.ubc.ca/ubcgif/iag/sftwrdocs/technotes/faq.htm#mesh) and [here](https://gif.eos.ubc.ca/software/utility_programs#3DmodelsMeshes).
 * **ESRI Grid:** Details [here](https://en.wikipedia.org/wiki/Esri_grid) and [here](http://desktop.arcgis.com/en/arcmap/10.3/manage-data/raster-and-images/esri-grid-format.htm)
