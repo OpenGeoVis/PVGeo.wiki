@@ -15,7 +15,6 @@
     - [[Read GeoEAS File|Read-GeoEAS-File-to-Table]]
     - [[Read Binary Packed Data|Read-Binary-Packed-Data-to-Table]]
     - [[Read Delimited File|Read-Delimited-File-to-Table]]
-
 - **Filters**
     - [[Table to Uniform Grid|Table-to-Uniform-Grid]]
     - [[Flip Grid Axii|Flip-Grid-Axii]]
@@ -24,7 +23,6 @@
     - [[Points to Tube|Points-to-Tube]]
     - [[Translate Origin of Grid|Translate-Origin-of-Grid]]
     - [[Normalize Array|Normalize-Array]]
-
 
 **Macros**
 - [[Using ParaView Macros|Using-PV-Macros]]
