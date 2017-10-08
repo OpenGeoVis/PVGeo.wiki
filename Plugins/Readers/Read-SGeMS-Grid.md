@@ -39,7 +39,7 @@ For example files to use with this reader, download any of the 2D or 3D files fr
 
 Here is the [Walker Lake Exhaustive DEM Categorized](http://www.trainingimages.org/uploads/3/4/0/5/3405352/c_wlticat.zip):
 
-![Walker Lake Cat](Plugins/Readers/waler_lake.png)
+![Walker Lake Cat](Plugins/Readers/walker_lake.png)
 
 and here is the [FLUVSIM object-based model](http://www.trainingimages.org/uploads/3/4/0/5/3405352/ti_fluvsim_big_channels3d.zip) with volume rendering as the representation display:
 
