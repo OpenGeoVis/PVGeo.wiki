@@ -35,13 +35,13 @@ Variable3
 ```
 
 # Example Use
-For example files to use with this reader, download any of the 2D or 3D files from [this website](http://www.trainingimages.org/training-images-library.html) and load them into ParaView using the SGeMS file reader. A 2D or 3D block of data should automatically be built and visualized.
+For example files to use with this reader, download any of the 2D or 3D files from [this website](http://www.trainingimages.org/training-images-library.html) and load them into ParaView using the 'Read SGeMS File to Uniform Grid' file reader. A 2D or 3D block of data should automatically be built and visualized.
 
 Here is the [Walker Lake Exhaustive DEM Categorized](http://www.trainingimages.org/uploads/3/4/0/5/3405352/a_wlreferencecat.zip):
 
 ![Walker Lake Cat](Plugins/Readers/walker_lake.png)
 
-and here is the [FLUVSIM object-based model](http://www.trainingimages.org/uploads/3/4/0/5/3405352/ti_fluvsim_big_channels3d.zip) with volume rendering as the representation display:
+and here is the [FLUVSIM object-based model](http://www.trainingimages.org/uploads/3/4/0/5/3405352/ti_fluvsim_big_channels3d.zip) with volume rendering as the representation:
 
 ![FLUVSIM](Plugins/Readers/fluvsim.png)
 
