@@ -8,11 +8,11 @@ This filter takes a vtkTable object with columns that represent data to be trans
 - oN Origin: the d1, d2, and d3 (x,y,z) coordinates for the south-west bottom corner of the data set. This is the corner from which we build the volume out. Note that you can translate this specification using the [Translate Origin of Grid](Translate-Origin-of-Grid) filter.
 
 ## Common Filters to Use Down the Pipeline
-- Contour
-- Threshold
+- [Translate Origin of Grid](Translate-Origin-of-Grid)
 - [Flip Grid Axii](Flip-Grid-Axii)
 - [Normalize Array](Normalize-Array)
-- [Translate Origin of Grid](Translate-Origin-of-Grid)
+- [Contour](https://www.paraview.org/Wiki/ParaView/Users_Guide/List_of_filters#Contour)
+- [Threshold](https://www.paraview.org/Wiki/ParaView/Users_Guide/List_of_filters#Threshold)
 
 # Example Use
 Say we have some data in 1D format or a series of 1D data sets, like a vtkTable where we have columns of data which we know can be restructured into a 2D or 3D volume. One great example is the the table made in the example for using the [Read Binary Packed Data](Read-Binary-Packed-Data-to-Table) reader. Follow the instructions to read in that data to a vtkTable. Once you have sample data in a vtkTable, we can apply a the 'Table to Uniform Grid' Filter and specify the shape of our volumetric data (for 2D data like this example, specify n1 and n2 accordingly and leave n3 as 1). The script provided in the example will output the extent, origin, and spacing parameters for you to use (best to copy/paste from that output into the parameter fields). This example will produce the 2D grid depicted on the [Read Binary Packed Data](Read-Binary-Packed-Data-to-Table) without the 'Warp by Scalar' filter.
