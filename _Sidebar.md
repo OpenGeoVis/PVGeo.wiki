@@ -10,6 +10,7 @@
 
 **Readers**
 * [[Read GeoEAS File|Read-GeoEAS-File-to-Table]]
+* [[Read SGeMs Grid File|Read-SGeMS-Grid]]
 * [[Read Packed Binaries|Read-Binary-File-to-Table]]
 * [[Read Delimited File|Read-Delimited-File-to-Table]]
 
@@ -24,7 +25,7 @@
 
 **[[Build Your Own Plugins|Build-Your-Own-Plugins]]**
 
-**Macros**
+**Macros|Using-Macros]]**
 * [[Advice For Making Macros|Advice-For-Making-Macros]]
 * [[Scene Export Macros|Scene-Export-Macros]]
 
