@@ -11,7 +11,7 @@
 **Readers**
 * [[Read GeoEAS File|Read-GeoEAS-File-to-Table]]
 * [[Read SGeMs Grid File|Read-SGeMS-Grid]]
-* [[Read Binary Packed Data|Read-Binary-Data-to-Table]]
+* [[Read Binary Packed Data|Read-Binary-Packed-Data-to-Table]]
 * [[Read Delimited File|Read-Delimited-File-to-Table]]
 
 **Filters**

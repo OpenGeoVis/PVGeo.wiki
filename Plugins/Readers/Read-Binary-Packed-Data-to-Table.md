@@ -38,4 +38,6 @@ data = struct.pack('>'+str(len(Z))+'f',*Z)
 f.write(data)
 f.close()
 ```
-Now select 'File->Open...' within ParaView and choose `test_file.bin` wherever you saved it. This reader will unpack the floats and load them into a table. You can now use this data in many ways. For example, apply a 'Table to Uniform Grid' filter (from this repository) and set the filter parameters to the information in the print out from when you ran the script above. Once you have vtkImageData made of our data, you can apply a 'Warp by Scalar' filter for a fun visualization effect to see 3D ripples!
+Now select 'File->Open...' within ParaView and choose `test_file.bin` wherever you saved it. This reader will unpack the floats and load them into a table. You can now use this data in many ways. For example, apply a 'Table to Uniform Grid' filter (from this repository) and set the filter parameters to the information in the print out from when you ran the script above. Once you have vtkImageData made of our data, you can apply a 'Warp by Scalar' filter for a fun visualization effect to see 3D ripples like the image below!
+
+![Ripple Example](ripple.png)
