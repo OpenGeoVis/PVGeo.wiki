@@ -17,7 +17,7 @@ data_c1_n5 data_c2_n5 data_c3_n5
 ...
 ```
 
-An example file might look something like this, where we have a 400 by 150 by 40 (x by y by z) grid with uniform spacing along each axis with three data arrays.:
+An example file might look something like this, where we have a 400 by 150 by 40 (x by y by z) grid with uniform spacing along each axis with three data arrays:
 ```
 400 150 40
 3
