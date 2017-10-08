@@ -1,1 +1,0 @@
-Example data shown in display images acquired from http://www.trainingimages.org/training-images-library.html
