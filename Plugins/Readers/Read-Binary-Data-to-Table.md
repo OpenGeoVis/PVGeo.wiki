@@ -11,7 +11,7 @@ import struct
 import numpy as np
 from scipy.stats import multivariate_normal
 
-# The space we are working with
+# The 2D space we are working with
 step = np.pi/64.
 x = y = np.arange(-np.pi,np.pi + step, step)
 X, Y = np.meshgrid(x,y)
