@@ -32,8 +32,12 @@ print("Origin: ", (np.min(x),np.min(y)))
 
 # Write out as packed floats
 Z = Z.flatten()
-f = open('test_file.bin', 'wb')
+f = open('/Users/bane/Desktop/examples/test_file.bin', 'wb')
+# Export as packed FLOATs
 data = struct.pack('>'+str(len(Z))+'f',*Z)
+# Export as packed DOUBLEs
+#data = struct.pack('>'+str(len(Z))+'d',*Z)
+print(len(data))
 f.write(data)
 f.close()
 ```
