@@ -17,7 +17,7 @@ data_c1_n5 data_c2_n5 data_c3_n5
 ...
 ```
 
-An example file might look something like this:
+An example file might look something like this, where we have a 400 by 150 by 40 (x by y by z) grid with uniform spacing along each axis with three data arrays.:
 ```
 400 150 40
 3
@@ -35,15 +35,18 @@ Variable3
 ```
 
 # Example Use
-For example files to use with this reader, download any of the 2D or 3D files from [this website](http://www.trainingimages.org/training-images-library.html) and load them into ParaView using this file reader. A 2D or 3D block of data should automatically be built and visualized.
+For example files to use with this reader, download any of the 2D or 3D files from [this website](http://www.trainingimages.org/training-images-library.html) and load them into ParaView using the SGeMS file reader. A 2D or 3D block of data should automatically be built and visualized.
 
-We will later add in the ability to specify the spacing and origin of the produced vtkImageData as advanced properties of this reader, however you can easily do this by adding a Python Programmable Filter that copies the data and changes these properties with this script:
+We will later add in the ability to specify the spacing and origin of the produced vtkImageData as advanced properties of this reader, however you can easily do this by adding a Python Programmable Filter that copies the data and changes these properties with a script like this one:
 
 ```py
 # Note: Set the ouput type to vtkImageData
 pdi = self.GetInput() # vtkImageData
 pdo = self.GetOutput() #vtkImageData
-pdo = pdi
-pdo.SetOrigin(o1_origin, o2_origin, o3_origin)
-pdo.SetSpacing(s1_spacing, s2_spacing, s3_spacing)
+# DeepCopy so that we do not disturb the input data
+pdo.DeepCopy(pdi)
+# x, y, z origin
+pdo.SetOrigin(x_origin, y_origin, z_origin)
+# spacing for each axial direction
+pdo.SetSpacing(x_spacing, y_spacing, z_spacing)
 ```
