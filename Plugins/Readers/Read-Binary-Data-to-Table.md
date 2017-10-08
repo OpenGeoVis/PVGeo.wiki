@@ -4,7 +4,7 @@ This filter reads in float data that is packed into a binary file format. It wil
 There is a checkbox you can use to specify double precision if needed and a text box where you can specify the data variable name. The default for the data variable name is the base name of the file, however you may want something less verbose or more specific.
 
 # Example Use
-For an example of how to use this reader, lets make our own test file of packed floats in binary format. Run this script on your OS to create a test file. It will compute a ripple function and write out all the `Z` data as packed floats.
+For an example of how to use this reader, lets make our own test file of packed floats in binary format. Run this script outside of ParaView to create a test file. It will compute a ripple function and write out all the `Z` data as packed floats.
 
 ```py
 import struct
@@ -38,4 +38,4 @@ data = struct.pack('>'+str(len(Z))+'f',*Z)
 f.write(data)
 f.close()
 ```
-Now select 'File->Open...' within ParaView and choose `test_file.bin` wherever you saved it. It will unpack the floats and load them into a table. You can now use this data in many ways. For example, apply a 'Table to Uniform Grid' filter (from this repository) and set the filter parameters to the information in the print out from when you ran the script above. Once you have vtkImageData made of our data, you can apply a 'Warp by Scalar' filter for a fun visualization effect to see 3D ripples!
+Now select 'File->Open...' within ParaView and choose `test_file.bin` wherever you saved it. This reader will unpack the floats and load them into a table. You can now use this data in many ways. For example, apply a 'Table to Uniform Grid' filter (from this repository) and set the filter parameters to the information in the print out from when you ran the script above. Once you have vtkImageData made of our data, you can apply a 'Warp by Scalar' filter for a fun visualization effect to see 3D ripples!
