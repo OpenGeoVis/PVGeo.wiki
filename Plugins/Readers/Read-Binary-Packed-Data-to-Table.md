@@ -32,7 +32,7 @@ print("Origin: ", (np.min(x),np.min(y)))
 
 # Write out as packed data: (FLOATs or DOUBLEs)
 Z = Z.flatten()
-f = open('/Users/bane/Desktop/examples/test_file.bin', 'wb')
+f = open('~/test_file.bin', 'wb')
 
 #### Choose data type here ####
 # Export as packed FLOATs
