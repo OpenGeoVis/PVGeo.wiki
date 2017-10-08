@@ -25,7 +25,8 @@
 
 **[[Build Your Own Plugins|Build-Your-Own-Plugins]]**
 
-**[[Macros|Using-PV-Macros]]**
+**Macros
+* [[Using ParaView Macros|Using-PV-Macros]]
 * [[Advice For Making Macros|Advice-For-Making-Macros]]
 * [[Scene Export Macros|Scene-Export-Macros]]
 
