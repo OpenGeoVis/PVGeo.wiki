@@ -9,7 +9,6 @@ For an example of how to use this reader, lets make our own test file of packed 
 ```py
 import struct
 import numpy as np
-from scipy.stats import multivariate_normal
 
 # The 2D space we are working with
 step = np.pi/64.
