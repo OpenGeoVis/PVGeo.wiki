@@ -30,7 +30,7 @@ print("Shape of grid: ", np.shape(Z))
 print("Spacing: ", step)
 print("Origin: ", (np.min(x),np.min(y)))
 
-# Write out as packed floats
+# Write out as packed data: (FLOATs or DOUBLEs)
 Z = Z.flatten()
 f = open('/Users/bane/Desktop/examples/test_file.bin', 'wb')
 
