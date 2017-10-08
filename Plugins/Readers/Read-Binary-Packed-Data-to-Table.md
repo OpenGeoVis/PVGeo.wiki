@@ -33,11 +33,15 @@ print("Origin: ", (np.min(x),np.min(y)))
 # Write out as packed floats
 Z = Z.flatten()
 f = open('/Users/bane/Desktop/examples/test_file.bin', 'wb')
+
+#### Choose data type here ####
 # Export as packed FLOATs
 data = struct.pack('>'+str(len(Z))+'f',*Z)
 # Export as packed DOUBLEs
+#   (be sure to enable the 'Double Values' checkbox
+#   on the reader when loading into ParaView)
 #data = struct.pack('>'+str(len(Z))+'d',*Z)
-print(len(data))
+
 f.write(data)
 f.close()
 ```
