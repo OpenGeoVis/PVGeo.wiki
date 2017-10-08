@@ -37,6 +37,14 @@ Variable3
 # Example Use
 For example files to use with this reader, download any of the 2D or 3D files from [this website](http://www.trainingimages.org/training-images-library.html) and load them into ParaView using the SGeMS file reader. A 2D or 3D block of data should automatically be built and visualized.
 
+Here is the [Walker Lake Exhaustive DEM Categorized](http://www.trainingimages.org/uploads/3/4/0/5/3405352/c_wlticat.zip):
+
+![Walker Lake Cat](Plugins/Readers/waler_lake.png)
+
+and here is the [FLUVSIM object-based model](http://www.trainingimages.org/uploads/3/4/0/5/3405352/ti_fluvsim_big_channels3d.zip) with volume rendering as the representation display:
+
+![FLUVSIM](Plugins/Readers/fluvsim.png)
+
 We will later add in the ability to specify the spacing and origin of the produced vtkImageData as advanced properties of this reader, however you can easily do this by adding a Python Programmable Filter that copies the data and changes these properties with a script like this one:
 
 ```py
