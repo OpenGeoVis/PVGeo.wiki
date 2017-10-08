@@ -8,11 +8,13 @@
 * [[About ParaView Plugins|Plugins]]
 * [[Install These Plugins|Install-Plugins]]
 
-**Readers**
-* [[Read SGeMs Grid File|Read-SGeMS-Grid]]
-* [[Read GeoEAS File|Read-GeoEAS-File-to-Table]]
-* [[Read Binary Packed Data|Read-Binary-Packed-Data-to-Table]]
-* [[Read Delimited File|Read-Delimited-File-to-Table]]
+**Plugnins**
+* [[Build Your Own Plugins|Build-Your-Own-Plugins]]
+* **Readers**
+    - [[Read SGeMs Grid File|Read-SGeMS-Grid]]
+    - [[Read GeoEAS File|Read-GeoEAS-File-to-Table]]
+    - [[Read Binary Packed Data|Read-Binary-Packed-Data-to-Table]]
+    - [[Read Delimited File|Read-Delimited-File-to-Table]]
 
 **Filters**
 * [[Table to Uniform Grid|Table-to-Uniform-Grid]]
@@ -23,7 +25,6 @@
 * [[Translate Origin of Grid|Translate-Origin-of-Grid]]
 * [[Normalize Array|Normalize-Array]]
 
-**[[Build Your Own Plugins|Build-Your-Own-Plugins]]**
 
 **Macros**
 * [[Using ParaView Macros|Using-PV-Macros]]
