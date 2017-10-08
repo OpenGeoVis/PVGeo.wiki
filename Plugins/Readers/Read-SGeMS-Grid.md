@@ -1,0 +1,49 @@
+# About this Reader
+The Stanford Geostatistical Modeling Software (SGeMS) ASCII format is much like the [GeoEAS](Read-GeoEAS-File-to-Table) file format. The reader we have developed for this format assumes the data to be defined on a regularly spaced grid and that the first line of the file will specify the dimensions of that grid. The output of this file reader is a vtkImageData object which is essentially a regularly spaced grid with varying dimensionality along each axis. The reader will only work if the format of the file strictly follows what is below. If your SGeMS file does not strictly follow the uniform grid format below then we recommend use the [GeoEAS](Read-GeoEAS-File-to-Table) file reader.
+
+# File Format
+The general format is as follows:
+```
+n1 n2 n3
+numberOfColumns
+Col1_name
+Col2_name
+Col2_name
+data_c1_n1 data_c2_n1 data_c3_n1
+data_c1_n2 data_c2_n2 data_c3_n2
+data_c1_n3 data_c2_n3 data_c3_n3
+data_c1_n4 data_c2_n4 data_c3_n4
+data_c1_n5 data_c2_n5 data_c3_n5
+...
+```
+
+An example file might look something like this:
+```
+400 150 40
+3
+Variable1
+Variable2
+Variable3
+0.908793985844 -0.141859993339 0.76693302393
+0.909209012985 0.0264630001038 0.935671985149
+0.908389985561 -0.0224980004132 0.885891973972
+0.906355023384 -0.0762720033526 0.83008402586
+0.895779013634 0.0125150000677 0.908294022083
+0.876645028591 -0.0550080016255 0.821636974812
+0.856096029282 0.0719339996576 0.928031027317
+...
+```
+
+# Example Use
+For example files to use with this reader, download any of the 2D or 3D files from [this website](http://www.trainingimages.org/training-images-library.html) and load them into ParaView using this file reader. A 2D or 3D block of data should automatically be built and visualized.
+
+We will later add in the ability to specify the spacing and origin of the produced vtkImageData as advanced properties of this reader, however you can easily do this by adding a Python Programmable Filter that copies the data and changes these properties with this script:
+
+```py
+# Note: Set the ouput type to vtkImageData
+pdi = self.GetInput() # vtkImageData
+pdo = self.GetOutput() #vtkImageData
+pdo = pdi
+pdo.SetOrigin(o1_origin, o2_origin, o3_origin)
+pdo.SetSpacing(s1_spacing, s2_spacing, s3_spacing)
+```
