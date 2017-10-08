@@ -8,14 +8,14 @@
 - [[About ParaView Plugins|Plugins]]
 - [[Install These Plugins|Install-Plugins]]
 
-**Plugnins**
+**Plugins**
 - [[Build Your Own Plugins|Build-Your-Own-Plugins]]
-- **[[Readers|Plugins/Readers]]**
+- **Readers**
     - [[Read SGeMs Grid File|Read-SGeMS-Grid]]
     - [[Read GeoEAS File|Read-GeoEAS-File-to-Table]]
     - [[Read Binary Packed Data|Read-Binary-Packed-Data-to-Table]]
     - [[Read Delimited File|Read-Delimited-File-to-Table]]
-- **[[Filters|Plugins/Filters]]**
+- **Filters**
     - [[Table to Uniform Grid|Table-to-Uniform-Grid]]
     - [[Flip Grid Axii|Flip-Grid-Axii]]
     - [[Reshape Table|Reshape-Table]]
