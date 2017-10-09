@@ -39,7 +39,7 @@ For example files to use with this reader, download any of the 2D or 3D files fr
 
 Here is the [Walker Lake Exhaustive DEM Categorized](http://www.trainingimages.org/uploads/3/4/0/5/3405352/a_wlreferencecat.zip) with a discretized color scale:
 
-![Walker Lake Cat](Plugins/Readers/walker_lake.png)
+![Walker Lake Cat](Plugins/Readers/walker_lake_cat.png)
 
 and here is the [FLUVSIM object-based model](http://www.trainingimages.org/uploads/3/4/0/5/3405352/ti_fluvsim_big_channels3d.zip) with volume rendering as the representation:
 
