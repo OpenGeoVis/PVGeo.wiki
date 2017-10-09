@@ -33,3 +33,10 @@ Variable3
 0.856096029282 0.0719339996576 0.928031027317
 ...
 ```
+
+## Common Filters to Use Down the Pipeline
+- [Table to Uniform Grid](Table-to-Uniform-Grid)
+- [Reshape Table](Reshape-Table)
+- [Table to Points](https://www.paraview.org/Wiki/ParaView/Users_Guide/List_of_filters#Table_To_Points)
+- [Table to Structured Grid](https://www.paraview.org/Wiki/ParaView/Users_Guide/List_of_filters#Table_To_Structured_Grid)
+- [Normalize Array](Normalize-Array)

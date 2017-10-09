@@ -33,6 +33,12 @@ Variable3
 0.856096029282 0.0719339996576 0.928031027317
 ...
 ```
+## Common Filters to Use Down the Pipeline
+- [Translate Origin of Grid](Translate-Origin-of-Grid)
+- [Flip Grid Axii](Flip-Grid-Axii)
+- [Normalize Array](Normalize-Array)
+- [Contour](https://www.paraview.org/Wiki/ParaView/Users_Guide/List_of_filters#Contour)
+- [Threshold](https://www.paraview.org/Wiki/ParaView/Users_Guide/List_of_filters#Threshold)
 
 # Example Use
 For example files to use with this reader, download any of the 2D or 3D files from [this website](http://www.trainingimages.org/training-images-library.html) and load them into ParaView using the 'Read SGeMS File to Uniform Grid' file reader. A 2D or 3D block of data should automatically be built and visualized.
