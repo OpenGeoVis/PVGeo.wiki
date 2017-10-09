@@ -41,7 +41,7 @@ Here is the [Walker Lake Exhaustive DEM Categorized](http://www.trainingimages.o
 
 ![Walker Lake Cat](Plugins/Readers/walker_lake_cat.png)
 
-and here is the [FLUVSIM object-based model](http://www.trainingimages.org/uploads/3/4/0/5/3405352/ti_fluvsim_big_channels3d.zip) with volume rendering as the representation:
+and here is the [FLUVSIM object-based model](http://www.trainingimages.org/uploads/3/4/0/5/3405352/ti_fluvsim_big_channels3d.zip) with a categorized color scale (bounding surfaces are set to be transparent):
 
 ![FLUVSIM](Plugins/Readers/fluvsim.png)
 
