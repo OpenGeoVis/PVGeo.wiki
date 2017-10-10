@@ -39,7 +39,7 @@ print("Spacing for all axii: ", step)
 print("Origin (x,y,0): ", (np.min(x),np.min(y)))
 
 
-#### Export Data Here: Floats or Doubles####
+#### Export Data Here: Floats or Doubles ####
 # Flatten the matrix in C-Contiguous manner
 Z = Z.flatten()
 # Open file to write binary data
