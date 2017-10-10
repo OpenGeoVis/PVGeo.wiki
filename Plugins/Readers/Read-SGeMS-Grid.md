@@ -54,7 +54,7 @@ and here is the [FLUVSIM object-based model](http://www.trainingimages.org/uploa
 We will later add in the ability to specify the spacing and origin of the produced vtkImageData as advanced properties of this reader, however you can easily do this by adding a Python Programmable Filter that copies the data and changes these properties with a script like this one:
 
 ```py
-# Note: Set the ouput type to vtkImageData
+# Note: Set the output type to vtkImageData
 pdi = self.GetInput() # vtkImageData
 pdo = self.GetOutput() #vtkImageData
 # DeepCopy so that we do not disturb the input data
