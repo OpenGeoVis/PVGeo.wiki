@@ -3,8 +3,8 @@ This filter takes a vtkTable object with columns that represent data to be trans
 
 ## Parameters
 - n1, n2, & n3: The number of elements in each of the three axial directions (n1 corresponds to x, n2 corresponds to y, n3 corresponds to z)
-- Use SEPlib: a boolean for if you want to use the SEPlib axial convents that n1 corresponds to z, n2 corresponds to x, and n3 corresponds to y.
-- sN Spacing: the spacing along each axial direction. Usually we specify a consistent spacing across all axial directions, but you can specify  to have unique spacings along each axial direction.
+- Use SEPlib: a boolean for if you want to use the SEPlib axial conventions that n1 corresponds to z, n2 corresponds to x, and n3 corresponds to y.
+- sN Spacing: the spacing along each axial direction. Usually we specify a consistent spacing across all axial directions, but you can specify to have unique spacings along each axial direction.
 - oN Origin: the d1, d2, and d3 (x,y,z) coordinates for the south-west bottom corner of the data set. This is the corner from which we build the volume out. Note that you can translate this specification using the [Translate Origin of Grid](Translate-Origin-of-Grid) filter.
 
 ## Common Filters to Use Down the Pipeline
