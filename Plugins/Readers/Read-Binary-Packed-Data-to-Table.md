@@ -34,9 +34,9 @@ for i in range(len(x)):
         Z[i,j] = f(X[i,j],Y[i,j])
 
 # Parameters for a 'Table to Uniform Grid' filter
-print("Shape of grid (nx,ny,nz): ", np.shape(Z))
+print("Shape of grid (n1,n2,n3): ", np.shape(Z))
 print("Spacing for all axii: ", step)
-print("Origin (x,y,0): ", (np.min(x),np.min(y)))
+print("Origin (x,y,z): ", (np.min(x),np.min(y),0.0))
 
 
 #### Export Data Here: Floats or Doubles ####
