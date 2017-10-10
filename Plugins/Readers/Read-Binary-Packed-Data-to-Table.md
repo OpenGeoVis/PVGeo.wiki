@@ -34,22 +34,23 @@ for i in range(len(x)):
         Z[i,j] = f(X[i,j],Y[i,j])
 
 # Parameters for a 'Table to Uniform Grid' filter
-print("Shape of grid: ", np.shape(Z))
-print("Spacing: ", step)
-print("Origin: ", (np.min(x),np.min(y)))
+print("Shape of grid (nx,ny,nz): ", np.shape(Z))
+print("Spacing for all axii: ", step)
+print("Origin (x,y,0): ", (np.min(x),np.min(y)))
 
-# Write out as packed data: (FLOATs or DOUBLEs)
+
+#### Export Data Here: Floats or Doubles####
+# Flatten the matrix in C-Contiguous manner
 Z = Z.flatten()
+# Open file to write binary data
 f = open('~/test_file.bin', 'wb')
-
-#### Choose data type here ####
-# Export as packed FLOATs
+# Pack as FLOATs:
 data = struct.pack('>'+str(len(Z))+'f',*Z)
-# Export as packed DOUBLEs
+# Or pack as DOUBLEs:
 #   (be sure to enable the 'Double Values' checkbox
 #   on the reader when loading into ParaView)
 #data = struct.pack('>'+str(len(Z))+'d',*Z)
-
+# Write out the packed data in binary format
 f.write(data)
 f.close()
 ```
