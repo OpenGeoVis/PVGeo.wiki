@@ -7,6 +7,7 @@
 - [[ParaView and VTK|ParaView-and-VTK]]
 - [[About ParaView Plugins|Plugins]]
 - [[Install These Plugins|Install-Plugins]]
+- [Using 3rd Party Py Libraries](Using-Outside-Python-Modules)
 
 **Plugins**
 - [[Build Your Own Plugins|Build-Your-Own-Plugins]]
@@ -28,6 +29,10 @@
 - [[Using ParaView Macros|Using-PV-Macros]]
 - [[Advice For Making Macros|Advice-For-Making-Macros]]
 - [[Scene Export Macros|Scene-Export-Macros]]
+- **Our Macros**
+    - [Many Slices Along Points](Many-Slices-Along-Points)
+**Examples**
+- [Slice Model Along Poly Line](Slice-Model-Along-Poly-Line)
 
 **Virtual Reality**
 - [[Exporting Visualizations|Exporting-Visualizations]]
