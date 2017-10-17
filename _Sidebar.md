@@ -1,4 +1,4 @@
-##### [About this Project](Home)
+### [About this Project](Home)
 
 [What's Next](What's-Next)
 
