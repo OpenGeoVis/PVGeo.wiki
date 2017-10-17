@@ -13,7 +13,7 @@
 - [Build Your Own Plugins](Build-Your-Own-Plugins)
 - **Readers**
     - [Read SGeMs Grid File](Read-SGeMS-Grid)
-    - [Read GeoEAS File](Read-GeoEAS-File-to-Table)
+    - [Read GSLIB File](Read-GSLIB-File-to-Table)
     - [Read Binary Packed Data](Read-Binary-Packed-Data-to-Table)
     - [Read Delimited File](Read-Delimited-File-to-Table)
 - **Filters**
