@@ -35,6 +35,6 @@
 **Examples**
 - [Slice Model Along PolyLine](Slice-Model-Along-PolyLine)
 
-**Virtual Reality**
+[Virtual Reality](Table-of-Contents#Virtual-Reality)
 - [Exporting Visualizations](Exporting-Visualizations)
 - [Entering Virtual Reality](Entering-Virtual-Reality)
