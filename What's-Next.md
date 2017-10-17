@@ -24,7 +24,7 @@ Documentation is soon to come. We want to do it right: with tutorials, examples,
 
 ## Macros:
 - [ ] Save screenshots in isometric views, side, top, etc. views
-- [x] Export slices of data set along poly line at every point on that line (normal is the vector from that point to the next)
+- [x] [Many Slices Along Points:](Many-Slices-Along-Points) Export slices of data set along poly line at every point on that line (normal is the vector from that point to the next)
 - [ ] Coming to all macros: ability to use a file selection prompt instead of hardcoding file names into the scripts.
 
 ## Examples:
