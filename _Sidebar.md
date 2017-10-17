@@ -5,11 +5,11 @@
 **Getting Started**
 - [How to Use This Wiki](How-to-Use-This-Wiki)
 - [ParaView and VTK](ParaView-and-VTK)
-- [About ParaView Plugins](Plugins)
 - [Install These Plugins](Install-Plugins)
 - [Using 3rd Party Py Libraries](Using-Outside-Python-Modules)
 
 **Plugins**
+- [About ParaView Plugins](Plugins)
 - [Our Readers](Table-of-Contents#readers)
 - [Our Filters](Table-of-Contents#filters)
 - [Build Your Own Plugins](Build-Your-Own-Plugins)

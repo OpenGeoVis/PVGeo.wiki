@@ -2,12 +2,12 @@
 - [About this Project](Home)
 - [How to Use This Wiki](How-to-Use-This-Wiki)
 - [ParaView and VTK](ParaView-and-VTK)
-- [About ParaView Plugins](Plugins)
 - [Install These Plugins](Install-Plugins)
 - [Using 3rd Party Py Libraries](Using-Outside-Python-Modules)
 - [What's Next](What's-Next)
 
 # Plugins
+- [About ParaView Plugins](Plugins)
 - [Build Your Own Plugins](Build-Your-Own-Plugins)
 ## Our Readers
 - [Read SGeMs Grid File](Read-SGeMS-Grid)
