@@ -6,6 +6,7 @@
 - [Using 3rd Party Py Libraries](Using-Outside-Python-Modules)
 - [What's Next](What's-Next)
 
+----
 # Plugins
 - [About ParaView Plugins](Plugins)
 - [Build Your Own Plugins](Build-Your-Own-Plugins)
@@ -23,6 +24,7 @@
 - [Translate Origin of Grid](Translate-Origin-of-Grid)
 - [Normalize Array](Normalize-Array)
 
+----
 # Macros
 - [Using ParaView Macros](Using-PV-Macros)
 - [Advice For Making Macros](Advice-For-Making-Macros)
@@ -30,9 +32,11 @@
 ## Our Macros
 - [Many Slices Along Points](Many-Slices-Along-Points)
 
+----
 # Examples
 - [Slice Model Along PolyLine](Slice-Model-Along-PolyLine)
 
+----
 # Virtual Reality
 - [Exporting Visualizations](Exporting-Visualizations)
 - [Entering Virtual Reality](Entering-Virtual-Reality)
