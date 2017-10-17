@@ -9,12 +9,12 @@
 
 # Plugins
 - [Build Your Own Plugins](Build-Your-Own-Plugins)
-## Readers
+## Our Readers
 - [Read SGeMs Grid File](Read-SGeMS-Grid)
 - [Read GSLIB File](Read-GSLIB-File-to-Table)
 - [Read Binary Packed Data](Read-Binary-Packed-Data-to-Table)
 - [Read Delimited File](Read-Delimited-File-to-Table)
-## Filters
+## Our Filters
 - [Table to Uniform Grid](Table-to-Uniform-Grid)
 - [Flip Grid Axii](Flip-Grid-Axii)
 - [Reshape Table](Reshape-Table)
