@@ -2,7 +2,7 @@
 
 **[What's Next](What's-Next)**
 
-**[Wiki Table of Contents](Table-of-Contents)
+**[Wiki Table of Contents](Table-of-Contents)**
 
 **Getting Started**
 - [How to Use This Wiki](How-to-Use-This-Wiki)
