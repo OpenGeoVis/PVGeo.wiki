@@ -33,7 +33,7 @@
     - [Many Slices Along Points](Many-Slices-Along-Points)
 
 **Examples**
-- [Slice Model Along Poly Line](Slice-Model-Along-Poly-Line)
+- [Slice Model Along PolyLine](Slice-Model-Along-PolyLine)
 
 **Virtual Reality**
 - [Exporting Visualizations](Exporting-Visualizations)

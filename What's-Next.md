@@ -1,4 +1,4 @@
-Â# Features on their way (immediate time frame):
+# Features on their way (immediate time frame):
 
 Here is a list of features that are shortly coming to this repo. This list will be regularly updated
 
@@ -17,19 +17,21 @@ Documentation is soon to come. We want to do it right: with tutorials, examples,
 - [ ] **Extract Array:** This will allow you to extract any array from any data structure as vtkPolyData.
 - [ ] **Transpose Grid:** Transpose or swap axii of grid data sets (vtkImageData and vtkRectilinearGrid)
 - [ ] **Reshape Table:** Adding ability to reshape using fortran ordering on the currently available filter.
-- [ ] **Structure Point Set:** This will take scattered point data and create connectivity/structure either in the form of hexahedrons or quads. More info to come.
+<!---
+**Structure Point Set:** This will take scattered point data and create connectivity/structure either in the form of hexahedrons or quads. More info to come.
+-->
 - [ ] **Make Cubes from Point Set:** This will take a point set and generate cube of some specified size at every point
-- [ ] **Projectional Slice:** Exports a slice of a data set projected on vtkPolyLine (capabilities are currently present in ParaView but we may modify)
 
 ## Macros:
 - [ ] Save screenshots in isometric views, side, top, etc. views
 - [x] Export slices of data set along poly line at every point on that line (normal is the vector from that point to the next)
 - [ ] Coming to all macros: ability to use a file selection prompt instead of hardcoding file names into the scripts.
 
-## Tutorials:
-- [ ] Tutorials for each filter / reader will be in their documentation.
-- [ ] How to export scene to a shareable 3D format
-- [ ] Importing topography (with satellite imagery)
+## Examples:
+- Tutorials for each filter / reader will be in their documentation.
+- [ ] How to export a scene to a shareable 3D format
+- [ ] Importing DEM topography (with/without satellite imagery)
+- [x] [Slice Model Along PolyLine:](Slice-Model-Along-PolyLine) How to export a slice of a data set projected on a vtkPolyLine (capabilities are currently present in ParaView)
 
 
 # Features eventually coming (long run):
