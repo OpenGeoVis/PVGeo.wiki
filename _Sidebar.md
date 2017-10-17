@@ -10,8 +10,8 @@
 
 **Plugins**
 - [About ParaView Plugins](Plugins)
-- [Our Readers](Table-of-Contents#readers)
-- [Our Filters](Table-of-Contents#filters)
+- [Our Readers](Table-of-Contents#our-readers)
+- [Our Filters](Table-of-Contents#our-filters)
 - [Build Your Own Plugins](Build-Your-Own-Plugins)
 
 **Macros**
