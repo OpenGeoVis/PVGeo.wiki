@@ -16,6 +16,8 @@ Through the deployment of this software, geophysicists will gain an ability to r
 
 -------
 ### Outline of Goals:
+These are the goals to achieve through publishing this repository but not necessarily the goals of the research project from which this repository was developed.
+
 * Develop and document geoscientific plugins for ParaView. These plugins will take advantage of ParaView and VTK’s Python wrapping and use the Python Programmable Filter in ParaView. The advantage to using Python Programmable filters is that they are easily modified by the end user and can be wrapped in XML to create a GUI for its use in ParaView while having the option to directly edit the source code live in ParaView.
 
     * Readers: Plugins that read common geoscientific and geophysical spatial data files (GeoEAS, UBC mesh, ESRI grid, etc.). Also make readers that read common raw data files (packed binary floats, delimited ASCII, etc.)
