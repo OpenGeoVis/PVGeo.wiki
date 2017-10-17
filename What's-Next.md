@@ -29,7 +29,7 @@ Documentation is soon to come. We want to do it right: with tutorials, examples,
 - [ ] Coming to all macros: ability to use a file selection prompt instead of hardcoding file names into the scripts.
 
 ## Examples:
-- Tutorials for each filter / reader will be in their documentation.
+- [ ] Tutorials for each filter / reader will be in their documentation.
 - [ ] How to export a scene to a shareable 3D format
 - [ ] Importing DEM topography (with/without satellite imagery)
 - [x] [Slice Model Along PolyLine:](Slice-Model-Along-PolyLine) How to export a slice of a data set projected on a vtkPolyLine (capabilities are currently present in ParaView)
