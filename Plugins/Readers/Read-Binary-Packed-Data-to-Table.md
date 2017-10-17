@@ -39,19 +39,25 @@ print("Spacing for all axii: ", step)
 print("Origin (x,y,z): ", (np.min(x),np.min(y),0.0))
 
 
-#### Export Data Here: Floats or Doubles ####
+#---- Export Data ----#
+# NOTE: Copy and paste the code below for your needs
+
 # Flatten the matrix in C-Contiguous manner
 Z = Z.flatten()
-# Open file to write binary data
-f = open('~/test_file.bin', 'wb')
+
+## Choose floats or doubles ##
 # Pack as FLOATs:
 data = struct.pack('>'+str(len(Z))+'f',*Z)
 # Or pack as DOUBLEs:
 #   (be sure to enable the 'Double Values' checkbox
 #   on the reader when loading into ParaView)
 #data = struct.pack('>'+str(len(Z))+'d',*Z)
+
+# Open file to write binary data
+f = open('~/test_file.bin', 'wb')
 # Write out the packed data in binary format
 f.write(data)
+# Close the file
 f.close()
 ```
 Now select 'File->Open...' within ParaView and choose `test_file.bin` wherever you saved it. This reader will unpack the floats and load them into a table. You can now use this data in many ways. For example, apply a 'Table to Uniform Grid' filter (from this repository) and set the filter parameters to the information in the print out from when you ran the script above. Once you have vtkImageData made of the data, you can apply a 'Warp by Scalar' filter for a fun visualization effect to see 3D ripples like the image below!
