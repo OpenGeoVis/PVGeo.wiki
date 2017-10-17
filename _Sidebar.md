@@ -2,7 +2,7 @@
 
 **[What's Next](What's-Next)**
 
-**[Wiki Table of Contents](Table-of-Contents)**
+**[Wiki Table of Contents](Wiki-Contents)**
 
 **Getting Started**
 - [How to Use This Wiki](How-to-Use-This-Wiki)
@@ -12,16 +12,16 @@
 
 **Plugins**
 - [About ParaView Plugins](Plugins)
-- [Our Readers](Table-of-Contents#our-readers)
-- [Our Filters](Table-of-Contents#our-filters)
+- [Our Readers](Wiki-Contents#our-readers)
+- [Our Filters](Wiki-Contents#our-filters)
 - [Build Your Own Plugins](Build-Your-Own-Plugins)
 
 **Macros**
 - [Using ParaView Macros](Using-PV-Macros)
 - [Advice For Making Macros](Advice-For-Making-Macros)
 - [Scene Export Macros](Scene-Export-Macros)
-- [Our Macros](Table-of-Contents#our-macros)
+- [Our Macros](Wiki-Contents#our-macros)
 
-[Examples](Table-of-Contents#examples)
+[Examples](Wiki-Contents#examples)
 
-[Virtual Reality](Table-of-Contents#virtual-reality)
+[Virtual Reality](Wiki-Contents#virtual-reality)
