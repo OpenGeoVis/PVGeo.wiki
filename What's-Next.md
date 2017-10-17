@@ -17,10 +17,11 @@ Documentation is soon to come. We want to do it right: with tutorials, examples,
 - [ ] **Extract Array:** This will allow you to extract any array from any data structure as vtkPolyData.
 - [ ] **Transpose Grid:** Transpose or swap axii of grid data sets (vtkImageData and vtkRectilinearGrid)
 - [ ] **Reshape Table:** Adding ability to reshape using fortran ordering on the currently available filter.
+- [ ] **Make Cubes from Point Set:** This will take a point set and generate cube of some specified size at every point
+
 <!---
 **Structure Point Set:** This will take scattered point data and create connectivity/structure either in the form of hexahedrons or quads. More info to come.
 -->
-- [ ] **Make Cubes from Point Set:** This will take a point set and generate cube of some specified size at every point
 
 ## Macros:
 - [ ] Save screenshots in isometric views, side, top, etc. views
