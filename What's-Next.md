@@ -1,35 +1,35 @@
-# Features on their way (immediate time frame):
+Â# Features on their way (immediate time frame):
 
 Here is a list of features that are shortly coming to this repo. This list will be regularly updated
 
 Documentation is soon to come. We want to do it right: with tutorials, examples, and detailed justification for need and use of each reader and filter.
 
 ## General Features:
-* Well logs! Readers for common formats and easy ways to project well logs in XYZ space
+- [ ] Well logs! Readers for common formats and easy ways to project well logs in XYZ space
 
 ## Readers:
-* **UBC Mesh:** both 2D and 3D. Details [here](https://www.eoas.ubc.ca/ubcgif/iag/sftwrdocs/technotes/faq.htm#mesh) and [here](https://gif.eos.ubc.ca/software/utility_programs#3DmodelsMeshes).
-* **ESRI Grid:** Details [here](https://en.wikipedia.org/wiki/Esri_grid) and [here](http://desktop.arcgis.com/en/arcmap/10.3/manage-data/raster-and-images/esri-grid-format.htm)
-* **ESRI shapefiles:** Details [here](https://www.esri.com/library/whitepapers/pdfs/shapefile.pdf) and [here](https://en.wikipedia.org/wiki/Shapefile)
+- [ ] **UBC Mesh:** both 2D and 3D. Details [here](https://www.eoas.ubc.ca/ubcgif/iag/sftwrdocs/technotes/faq.htm#mesh) and [here](https://gif.eos.ubc.ca/software/utility_programs#3DmodelsMeshes).
+- [ ] **ESRI Grid:** Details [here](https://en.wikipedia.org/wiki/Esri_grid) and [here](http://desktop.arcgis.com/en/arcmap/10.3/manage-data/raster-and-images/esri-grid-format.htm)
+- [ ] **ESRI shapefiles:** Details [here](https://www.esri.com/library/whitepapers/pdfs/shapefile.pdf) and [here](https://en.wikipedia.org/wiki/Shapefile)
 * Suggestions? Post on the [Issues page](https://github.com/banesullivan/ParaViewGeophysics/issues) as a feature request.
 
 ## Filters:
-* **Extract Array:** This will allow you to extract any array from any data structure as vtkPolyData.
-* **Transpose Grid:** Transpose or swap axii of grid data sets (vtkImageData and vtkRectilinearGrid)
-* **Reshape Table:** Adding ability to reshape using fortran ordering on the currently available filter.
-* **Structure Point Set:** This will take scattered point data and create connectivity/structure either in the form of hexahedrons or quads. More info to come.
-* **Make Cubes from Point Set:** This will take a point set and generate cube of some specified size at every point
-* **Projectional Slice:** Exports a slice of a data set projected on vtkPolyLine (capabilities are currently present in ParaView but we may modify)
+- [ ] **Extract Array:** This will allow you to extract any array from any data structure as vtkPolyData.
+- [ ] **Transpose Grid:** Transpose or swap axii of grid data sets (vtkImageData and vtkRectilinearGrid)
+- [ ] **Reshape Table:** Adding ability to reshape using fortran ordering on the currently available filter.
+- [ ] **Structure Point Set:** This will take scattered point data and create connectivity/structure either in the form of hexahedrons or quads. More info to come.
+- [ ] **Make Cubes from Point Set:** This will take a point set and generate cube of some specified size at every point
+- [ ] **Projectional Slice:** Exports a slice of a data set projected on vtkPolyLine (capabilities are currently present in ParaView but we may modify)
 
 ## Macros:
-* Save screenshots in isometric views, side, top, etc. views
-* Export slices of data set along poly line at every point on that line (normal is the vector from that point to the next)
-* Coming to all macros: ability to use a file selection prompt instead of hardcoding file names into the scripts.
+- [ ] Save screenshots in isometric views, side, top, etc. views
+- [x] Export slices of data set along poly line at every point on that line (normal is the vector from that point to the next)
+- [ ] Coming to all macros: ability to use a file selection prompt instead of hardcoding file names into the scripts.
 
 ## Tutorials:
-* Tutorials for each filter / reader will be in their documentation.
-* How to export scene to a shareable 3D format
-* Importing topography (with satellite imagery)
+- [ ] Tutorials for each filter / reader will be in their documentation.
+- [ ] How to export scene to a shareable 3D format
+- [ ] Importing topography (with satellite imagery)
 
 
 # Features eventually coming (long run):
