@@ -6,6 +6,8 @@ This repository is all about using ParaView in the geosciences for data and mode
 
 This repository was produced from the work of an undergraduate research project at the Colorado School of Mines titled: Illuminating the Value of Geophysical Imaging through Visualization and Virtual Reality.
 
+Use the [Wiki Contents](Wiki-Contents) to explore the Wiki and to find all documentation for readers, filters, macros, and more as you need.
+
 
 <img src="figs/earth.png" width="370"/> <img src="figs/vel2_iso.png" width="320"/>
 
