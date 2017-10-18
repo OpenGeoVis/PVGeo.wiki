@@ -1,4 +1,4 @@
-[About this Project](Home)
+[Wiki Home](Home)
 
 [What's Next](What's-Next)
 
