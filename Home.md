@@ -9,7 +9,7 @@ This repository was produced from the work of an undergraduate research project 
 Use the [Wiki Contents](Wiki-Contents) to explore the Wiki and to find all documentation for readers, filters, macros, and more as you need.
 
 
-<img src="figs/indo_clip.png" height="220"/> <img src="figs/vel2_iso.png" height="220"/>
+<img src="figs/indo_clip.png" height="200"/> <img src="figs/vel2_iso.png" height="200"/>
 
 ## Purpose
 The primary goal of this project is to build plugins for the open-source, multi-platform, data analysis, and visualization application [ParaView](https://www.paraview.org) by Kitware. These plugins are tailored to the visualization of spatially referenced data in the geosciences. The overarching purpose is to develop a heavily documented library of plugins, macros, and examples of how to view standard formats of geoscientific, especially geophysical, data on the ParaView software platform.
