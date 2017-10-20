@@ -1,4 +1,4 @@
-# Features on their way (immediate time frame):
+# Features on their way:
 
 Here is a list of features that are shortly coming to this repo. This list will be regularly updated
 
@@ -8,12 +8,14 @@ Documentation is soon to come. We want to do it right: with tutorials, examples,
 Suggestions? Post on the [Issues page](https://github.com/banesullivan/ParaViewGeophysics/issues) as a feature request.
 
 ## General Features:
-- [ ] Well logs! Readers for common formats and easy ways to project well logs in XYZ space
+- [ ] How to send data scenes made using the Readers, Filters, and Macros in this repository over to the Virtual Reality build of ParaView
+- [ ] How to build your own plugins using this project's framework and build scripts
 
 ## Readers:
 - [ ] **UBC Mesh:** both 2D and 3D. Details [here](https://www.eoas.ubc.ca/ubcgif/iag/sftwrdocs/technotes/faq.htm#mesh) and [here](https://gif.eos.ubc.ca/software/utility_programs#3DmodelsMeshes).
 - [ ] **ESRI Grid:** Details [here](https://en.wikipedia.org/wiki/Esri_grid) and [here](http://desktop.arcgis.com/en/arcmap/10.3/manage-data/raster-and-images/esri-grid-format.htm)
 - [ ] **ESRI shape files:** Details [here](https://www.esri.com/library/whitepapers/pdfs/shapefile.pdf) and [here](https://en.wikipedia.org/wiki/Shapefile)
+- [ ] **Well logs:** Readers for common formats and easy ways to project well logs in XYZ space
 
 ## Filters:
 - [ ] **Extract Array:** This will allow you to extract any array from any data structure as vtkPolyData.
@@ -26,14 +28,16 @@ Suggestions? Post on the [Issues page](https://github.com/banesullivan/ParaViewG
 -->
 
 ## Macros:
+- [ ] How to start making your own macros (tips, tricks, and general advice)
 - [ ] Save screenshots in isometric views, side, top, etc. views
-- [x] [Many Slices Along Points:](Many-Slices-Along-Points) Export slices of data set along poly line at every point on that line (normal is the vector from that point to the next)
 - [ ] Coming to all macros: ability to use a file selection prompt instead of hardcoding file names into the scripts.
+- [x] [Many Slices Along Points:](Many-Slices-Along-Points) Export slices of data set along poly line at every point on that line (normal is the vector from that point to the next)
 
 ## Examples:
 - [ ] Tutorials for each filter / reader will be in their documentation.
 - [ ] How to export a scene to a shareable 3D format
 - [ ] Importing DEM topography (with/without satellite imagery)
+- [ ] Slicing/cropping a data scene through all components/datasets
 - [x] [Slice Model Along PolyLine:](Slice-Model-Along-PolyLine) How to export a slice of a data set projected on a vtkPolyLine (capabilities are currently present in ParaView)
 
 
