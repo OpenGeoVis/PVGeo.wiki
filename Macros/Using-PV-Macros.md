@@ -1,5 +1,7 @@
 More to come!
 
+<!--- TODO --->
+
 # What are Macros?
 Macros are scripts that complete tedious or recurring tasks either in ParaViews gui or in ParaView's batch processing environment. We will commonly use macros for the loading of scenes and for the exporting of scenes. It is often helpful to set up a macro for a project so that you ca easily run all the visualization processing at once each time you update your model files or create new versions of your data. We will also use macros to complete common tasks like saving screenshots of isometric views of a data seen or tedious tasks like making numerous slices of a single data set along a line.
 
