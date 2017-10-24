@@ -15,6 +15,7 @@
 Here is a list of all the readers we provide in this repository:
 - [Read SGeMs Grid File](Read-SGeMS-Grid)
 - [Read GSLIB File](Read-GSLIB-File-to-Table)
+- [Read UBC Mesh Two File Format](Read-UBC-Mesh-Two-File-Format)
 - [Read Binary Packed Data](Read-Binary-Packed-Data-to-Table)
 - [Read Delimited File](Read-Delimited-File-to-Table)
 
