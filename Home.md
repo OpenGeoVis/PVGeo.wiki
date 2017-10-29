@@ -1,6 +1,8 @@
 # Welcome to the ParaView for Geophysics wiki!
 
-#### *NOTICE:* This wiki is under development and may currently lack content.
+## NOTICE: The Wiki is deprecated. We will soon delete all of this content.
+
+## All documentation is on the [Read the Docs](http://paraviewgeophysics.readthedocs.io/) page now
 
 This repository is all about using ParaView in the geosciences for data and model visualization. Through visualization, we can bring value to data and hold the products of geoscience in a new light to interested parties.
 
